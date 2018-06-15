@@ -3,11 +3,15 @@ _E = mc ^2^_
 
 \zeta(s) = \sum_{n=1}^\infty \frac{1}{n^s}
 
+&zeta;(s) = &Sigma;<sub>n=1</sub><sup>&alpha;</sup> \frac{1}{n^s}
+
 E = mc<sup>2</sup>
 
 \beta
 
 \*
+
+h<sub>&theta;</sub>(x) = &theta;<sub>o</sub> x + &theta;<sub>1</sub>x
 
 ==code 程式碼==
     loop for j=1..10
