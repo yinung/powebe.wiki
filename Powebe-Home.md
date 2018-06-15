@@ -1,0 +1,1 @@
+Welcome to the powebe wiki! Powebe is a Platform Of Web-based Economic and Behavioral Experiments for conducting economic and behavioral experiments.  The platform is designed to allow experimenters to run economic/behavioral experiments via usual world-wide-web browsers of networked computers. No additional installation of software is required on users’ side.
