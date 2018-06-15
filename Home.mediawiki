@@ -1,2 +1,3 @@
 Welcome to the powebe wiki!
 [[Powebe-Home]]
+[[如何編輯-wiki]]
