@@ -1,0 +1,15 @@
+==方程式==
+_E = mc ^2^_
+
+\zeta(s) = \sum_{n=1}^\infty \frac{1}{n^s}
+
+E = mc<sup>2</sup>
+
+\beta
+
+\*
+
+==code 程式碼==
+    loop for j=1..10
+    ...
+    endloop
